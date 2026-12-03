@@ -1,0 +1,80 @@
+body  {
+background-color: blanchedalmond;
+}
+
+
+.tituloprincipal{
+color: rgb(119, 107, 91);
+text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 250%;
+border: 3px solid ;
+}
+.menunavegacion{
+text-align: center;
+display: grid;
+gap: 10PX;
+}
+
+
+.elementoa{
+    background-color: rgb(230, 82, 90);
+    color: antiquewhite;
+    font-size: x-large;
+    border: 2px solid rgba(255, 0, 0, 0.562);
+}
+
+.letras{
+     font-family: "Slabo 13px", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.imagenprincipal{
+
+width: 200px;
+
+
+}
+.contacto{
+    display: grid;
+    gap: 20px;
+    width: 300px;
+    
+}
+.Maps{
+display: flex;
+justify-content: center;
+gap: 5%;
+margin-top: 3%;
+background-color: hsl(41, 28%, 78%);
+
+}
+
+.ImagenPromo{
+
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 5%;
+
+}
+.imagen123{
+width: 40%;
+height: 40%;
+
+
+}
+.titulosecundario{
+color: rgb(119, 107, 91);
+text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 25px;
+border: 3px solid ;
+}
+
+.depi{
+display: flex;
+justify-content: center;
+align-items: center;
+}
