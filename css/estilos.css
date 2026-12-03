@@ -78,3 +78,12 @@ display: flex;
 justify-content: center;
 align-items: center;
 }
+.imgind{
+    width: 70%;
+    height: 70%;
+}
+
+.imgindex{
+    display: grid;
+ grid-template-columns: repeat(3fr, 100%);
+}
