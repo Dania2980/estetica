@@ -1,47 +1,92 @@
-body  {
-background-color: blanchedalmond;
+
+body {
+    background-color: blanchedalmond;
+}
+
+.tituloprincipal {
+    color: rgb(119, 107, 91);
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 250%;
+    border: 3px solid;
+}
+
+.titulosecundario {
+    color: rgb(119, 107, 91);
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    border: 3px solid;
 }
 
 
-.tituloprincipal{
-color: rgb(119, 107, 91);
-text-align: center;
-font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-font-size: 250%;
-border: 3px solid ;
-}
-.menunavegacion{
-text-align: center;
-display: grid;
-gap: 10PX;
+.menunavegacion {
+    text-align: center;
+    display: grid;
+    gap: 10px;
 }
 
-
-.elementoa{
+.elementoa {
     background-color: rgb(230, 82, 90);
     color: antiquewhite;
     font-size: x-large;
     border: 2px solid rgba(255, 0, 0, 0.562);
 }
 
-.letras{
-     font-family: "Slabo 13px", serif;
-  font-weight: 400;
-  font-style: normal;
-}
 
-.imagenprincipal{
-
-width: 200px;
-
-
+.letras {
+    font-family: "Slabo 13px", serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 
-    * {
+.imagenprincipal {
+    width: 200px;
+    max-width: 100%;
+}
+
+
+.depi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.imageninicio {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    height: auto;
+    margin: auto;
+}
+
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.galeria img {
+    width: 28%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+* {
     box-sizing: border-box;
 }
- .Maps {
+
+.Maps {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: center;
@@ -55,6 +100,7 @@ width: 200px;
 
     background-color: hsl(41, 28%, 78%);
 }
+
 
 .contacto {
     display: grid;
@@ -73,7 +119,19 @@ width: 200px;
 
 .contacto textarea {
     min-height: 120px;
+    resize: vertical;
 }
+
+
+
+.contacto button {
+    padding: 10px;
+    background-color: rgb(230, 82, 90);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
 
 .mapagoogle {
     width: 100%;
@@ -82,39 +140,35 @@ width: 200px;
     border: 0;
 }
 
+
 .Maps > div:last-child {
     line-height: 1.6;
 }
 
-.ImagenPromo{
 
-display: flex;
-justify-content: center;
-align-items: center;
-gap: 5%;
-
-}
-.imagen123{
-width: 40%;
-height: 40%;
-
-
-}
-.titulosecundario{
-color: rgb(119, 107, 91);
-text-align: center;
-font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-font-size: 25px;
-border: 3px solid ;
+.ImagenPromo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
 }
 
-.depi{
-display: flex;
-justify-content: center;
-align-items: center;
+.imagen123 {
+    width: 40%;
+    height: auto;
+    max-width: 100%;
 }
+
+
+.imgservicios {
+    max-width: 100%;
+    height: auto;
+}
+
 
 @media (max-width: 900px) {
+
+   
 
     .Maps {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -125,16 +179,47 @@ align-items: center;
         text-align: center;
     }
 
+    .imageninicio {
+        width: 90%;
+    }
+
+    .galeria img {
+        width: 45%;
+        height: 220px;
+    }
+
+    
+
+    .imagen123 {
+        width: 45%;
+    }
+
 }
 
 
-@media (max-width: 600px) {
-        .imgservicios{
-            width: 70%;
-            height: 70%;
-        }
 
-        .Maps {
+@media (max-width: 600px) {
+
+
+    .tituloprincipal {
+        font-size: 180%;
+    }
+
+    .imagenprincipal {
+        width: 150px;
+    }
+
+    .elementoa {
+        font-size: large;
+    }
+
+    
+    .titulosecundario {
+        font-size: 22px;
+    }
+
+
+    .Maps {
         grid-template-columns: 1fr;
         width: 95%;
         padding: 15px;
@@ -153,5 +238,42 @@ align-items: center;
     .Maps > div:last-child {
         text-align: center;
     }
-}
 
+
+    .imageninicio {
+        width: 100%;
+        height: auto;
+    }
+
+    .galeria {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .galeria img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+
+    .ImagenPromo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .imagen123 {
+        width: 90%;
+        height: auto;
+    }
+
+    .imgservicios {
+        width: 90%;
+        height: auto;
+    }
+
+    .depi {
+        flex-direction: column;
+    }
+
+}
