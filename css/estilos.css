@@ -87,6 +87,14 @@ align-items: center;
     display: grid;
  grid-template-columns: repeat(3fr, 100%);
 }
+@media (max-width: 1200px) {
+
+    
+        .Maps{
+display: grid;
+
+}
+}
 @media (max-width: 600px) {
      .imgservicios{
             width: 70%;
