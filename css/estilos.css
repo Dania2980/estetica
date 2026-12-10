@@ -92,4 +92,12 @@ align-items: center;
             width: 70%;
             height: 70%;
         }
+    .Maps{
+display: grid;
+justify-content: center;
+gap: 5%;
+margin-top: 3%;
+background-color: hsl(41, 28%, 78%);
+
+}
 }
