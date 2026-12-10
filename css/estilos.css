@@ -36,19 +36,54 @@ width: 200px;
 
 
 }
-.contacto{
-    display: grid;
-    gap: 20px;
-    width: 300px;
-    
-}
-.Maps{
-display: flex;
-justify-content: center;
-gap: 5%;
-margin-top: 3%;
-background-color: hsl(41, 28%, 78%);
 
+
+    * {
+    box-sizing: border-box;
+}
+ .Maps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+
+    background-color: hsl(41, 28%, 78%);
+}
+
+.contacto {
+    display: grid;
+    gap: 15px;
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+}
+
+.contacto input,
+.contacto textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+}
+
+.contacto textarea {
+    min-height: 120px;
+}
+
+.mapagoogle {
+    width: 100%;
+    max-width: 100%;
+    height: 280px;
+    border: 0;
+}
+
+.Maps > div:last-child {
+    line-height: 1.6;
 }
 
 .ImagenPromo{
@@ -78,34 +113,45 @@ display: flex;
 justify-content: center;
 align-items: center;
 }
-.imgind{
-    width: 70%;
-    height: 70%;
-}
 
-.imgindex{
-    display: grid;
- grid-template-columns: repeat(3fr, 100%);
-}
-@media (max-width: 1200px) {
+@media (max-width: 900px) {
 
-    
-        .Maps{
-display: grid;
+    .Maps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .Maps > div:last-child {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
 
 }
-}
+
+
 @media (max-width: 600px) {
-     .imgservicios{
+        .imgservicios{
             width: 70%;
             height: 70%;
         }
-    .Maps{
-display: grid;
-justify-content: center;
-gap: 5%;
-margin-top: 3%;
-background-color: hsl(41, 28%, 78%);
 
+        .Maps {
+        grid-template-columns: 1fr;
+        width: 95%;
+        padding: 15px;
+        gap: 25px;
+    }
+
+    .contacto {
+        max-width: 100%;
+    }
+
+    .mapagoogle {
+        width: 100%;
+        height: 220px;
+    }
+
+    .Maps > div:last-child {
+        text-align: center;
+    }
 }
-}
+
