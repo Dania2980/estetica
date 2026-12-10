@@ -87,3 +87,8 @@ align-items: center;
     display: grid;
  grid-template-columns: repeat(3fr, 100%);
 }
+@media (max-width: 600px) {
+    .depi {
+        flex-direction: column;
+    }
+}
